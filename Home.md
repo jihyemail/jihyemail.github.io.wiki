@@ -11,7 +11,7 @@ Welcome to the jihyemail.github.io wiki!
 
 # Integration APIs
 
-- `GET /api/account/mail/?username=test@example.com` : Find account by username (used for mailbox)
+- `GET /api/account/mail/test@example.com` : Find account by username (used for mailbox)
    RESPONSE: `mailbox_id`
 - `POST /api/account/mail/-/authenticate?username=test@example.com` : Find authenticated account by credential (used for smtp authentication)
    REQUEST: username, password, login type (LOGIN, PLAIN, CRAM-MD5)
